@@ -90,7 +90,8 @@ and robust MAP prior.}
 
 \item{n.t}{Sample size for the treatment arm.}
 
-\item{decision}{Decision rule to compare the treatment with the control;
+\item{decision}{Decision rule to compare the treatment with the control.
+Binary simulations require a one-sided rule with one distance per trial;
 see \code{\link[RBesT]{decision2S}}.}
 
 \item{ntrial}{Number of trials simulated.}

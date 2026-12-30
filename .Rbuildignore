@@ -1,3 +1,4 @@
 ^BayesianHybridDesign\.Rproj$
 ^\.Rproj\.user$
 ^cran-comments\.md$
+^(Server|UI)\.R$
