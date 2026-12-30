@@ -23,10 +23,8 @@
 #' @return The expected effective sample size.
 #'
 #' @examples
-#' \donttest{
 #' EESS(pc=0.3,nc=40,pch=0.3,nche=40,nch=180, a0c=0.001,b0c=0.001,
 #' delta_threshold=0.1,method="Empirical Bayes", theta=0.5, eta=1)
-#' }
 #'
 #' @export
 #'

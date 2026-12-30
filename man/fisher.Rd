@@ -29,9 +29,7 @@ A wrapper for \code{stats::fisher.test} to conveniently compare response rates
 between two arms (experimental and control).
 }
 \examples{
-\donttest{
 fisher(Yc=12, nc=40, Yt=19, nt=40)
-}
 
 }
 \seealso{

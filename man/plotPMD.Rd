@@ -29,18 +29,16 @@ concurrent control arms, based on an object from \code{power.DPP()}. Can
 compare one or two such objects on the same plot.
 }
 \examples{
-\donttest{
 # nsim reduced for faster example
 o1a <- power.DPP(pt=0.65, nt=60, pc=0.45, nc=30, pc.calib=0.45,
-                 pch=0.45, nche=60, nch=200, alpha=0.1, nsim=1000)
+                 pch=0.45, nche=60, nch=200, alpha=0.1, nsim=100)
 o1b <- power.DPP(pt=0.65, nt=60, pc=0.45, nc=30, pc.calib=0.45,
-                 pch=0.45, nche=30, nch=200, alpha=0.1, nsim=1000)
+                 pch=0.45, nche=30, nch=200, alpha=0.1, nsim=100)
 
 # Plot a single object
 stats1 <- plotPMD(o=o1a)
 
 # Plot two objects for comparison
 stats2 <- plotPMD(o=o1a, o2=o1b)
-}
 
 }

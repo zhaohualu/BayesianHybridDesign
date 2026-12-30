@@ -23,9 +23,7 @@
 #' }
 #'
 #' @examples
-#' \donttest{
 #' Frequentist.Analysis(Yt=18, nt=40, Yc=13, nc=40, conflev=0.8)
-#' }
 #'
 #' @export
 #'

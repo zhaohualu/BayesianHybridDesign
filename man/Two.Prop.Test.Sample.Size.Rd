@@ -29,9 +29,7 @@ Calculates the required sample size for a two-group comparison of
 proportions based on the method of Casagrande, Pike, and Smith (1978).
 }
 \examples{
-\donttest{
 Two.Prop.Test.Sample.Size(p1=0.27, p2=0.47, alpha = 0.10, beta=0.2, r=2)
-}
 
 }
 \seealso{

@@ -26,7 +26,8 @@ runCalibratedSAM(
   seed.hist = 1000,
   seed.gMAP = 2000,
   seed.SAM = 3000,
-  seed.cal = 4000
+  seed.cal = 4000,
+  verbose = FALSE
 )
 }
 \arguments{
@@ -86,6 +87,9 @@ Set \code{pt = pc} for Type I Error, or \code{pt > pc} for Power).}
 \item{seed.SAM}{Seed for the main \code{runSAM} simulation call.}
 
 \item{seed.cal}{Seed for the calibration \code{runSAM} call.}
+
+\item{verbose}{Logical. If \code{TRUE}, print the calibration SAM distribution
+values. Defaults to \code{FALSE}.}
 }
 \value{
 A list with the following components:
@@ -128,7 +132,7 @@ proportion of simulations where the posterior probability exceeds these
 calibrated thresholds. This proportion represents the final Type I Error or Power.
 }
 \examples{
-\dontrun{
+\donttest{
 # Example uses functions from the RBesT package
 library(RBesT)
 

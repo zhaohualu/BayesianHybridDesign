@@ -31,9 +31,7 @@ A numeric scalar representing the calculated statistical power.
 This function calculates the power by simulations using Fisher's exact test.
 }
 \examples{
-\donttest{
 # nsim is reduced for a quick example run
 fisher.power(pt = 0.5, nt = 40, pc = 0.3, nc = 40, nsim = 1000, seed = 2000)
-}
 
 }

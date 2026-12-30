@@ -12,9 +12,7 @@
 #'   confidence limits.
 #'
 #' @examples
-#' \donttest{
 #' exactci(r=4, n=20, conflev=0.95)
-#' }
 #'
 #' @export
 #'

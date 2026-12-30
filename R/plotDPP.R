@@ -6,8 +6,9 @@
 #'
 #' @param DPP An object produced by the `DPP.analysis()` function.
 #'
+#' @return No return value, called for side effects.
+#'
 #' @examples
-#' \donttest{
 #' o <- DPP.analysis(Yt=39, nt=60, Yc=13, nc=30, Ych=90, nch=200, nche = 30,
 #'                   a0c= 0.001, b0c= 0.001, a0t= 0.001, b0t= 0.001,
 #'                   delta_threshold = 0.1, method = "Empirical Bayes",
@@ -15,10 +16,10 @@
 #'
 #' # Call the function using its defined name 'plotDPP'
 #' plotDPP(DPP = o)
-#' }
 #'
 #' @importFrom stats dbeta
 #' @importFrom graphics plot lines polygon legend
+#' @importFrom grDevices rgb
 #' @export
 plotDPP <- function(DPP) {
   ### plot the posterior density curves
@@ -37,17 +38,15 @@ plotDPP <- function(DPP) {
   lines(x, yhc, col = "red", lwd = 2)
   lines(x, yt, col = "green", lwd = 2)
 
-  # Fill under first curve
+  # Fill under first curve (Concurrent Control - Blue)
   polygon(c(x, rev(x)), c(yc, rep(0, length(yc))),
           col = grDevices::rgb(0, 0, 1, 0.3), border = NA)
 
-  ## GEMINI'S NOTE: This block of code is an exact duplicate of the following
-  ## block and should be removed. See revision instruction #2.
-  # Fill under second curve
+  # Fill under second curve (Hybrid Control - Red)
   polygon(c(x, rev(x)), c(yhc, rep(0, length(yhc))),
           col = grDevices::rgb(1, 0, 0, 0.3), border = NA)
 
-  # Fill under experimental curve
+  # Fill under experimental curve (Experimental - Green)
   polygon(c(x, rev(x)), c(yt, rep(0, length(yt))),
           col = grDevices::rgb(0, 1, 0, 0.3), border = NA)
 

@@ -49,6 +49,12 @@ support(mix)
 
 \item{l}{Link values.}
 }
+\value{
+A numeric vector of length 2 containing the lower and upper bounds
+of the support for the specified mixture distribution. If the mixture
+type is unknown (default method), it returns the character string
+"Unknown mixture".
+}
 \description{
 Returns the support of a distribution. This function is adapted from
 the 'SAMprior' package (v1.1.1) to support the \code{\link{runSAM}} function.

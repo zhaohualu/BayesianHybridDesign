@@ -40,11 +40,8 @@
 #' @export
 #'
 #' @examples
-#' \dontrun{
-#' # Note: This example relies on the internal package function 'borrow.wt'
-#' Bayesian.Hybrid.Analysis(Yt=18, nt=40, Yc=13, nc=40, Ych=73,
-#'                          nche=40, nch=234)
-#' }
+#' Bayesian.Hybrid.Analysis(Yt = 8, nt = 20, Yc = 6, nc = 20, Ych = 12,
+#'                          nche = 20, nch = 40)
 Bayesian.Hybrid.Analysis <- function(Yt=20, nt=40, Yc=12, nc=40, Ych=73,
                                      nche=40, nch=234, sig=0.90, credlev = 0.8,
                                      a0c=0.001, b0c=0.001, a0t=0.001, b0t=0.001,

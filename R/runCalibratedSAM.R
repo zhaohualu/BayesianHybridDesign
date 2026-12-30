@@ -57,6 +57,8 @@
 #'   `RBesT::mixbeta(c(1, 0.001, 0.001))`.
 #' @param seed.hist Seed for generating historical data.
 #' @param seed.gMAP Seed for the [RBesT::gMAP()] function.
+#' @param verbose Logical. If TRUE, print the calibration SAM distribution
+#'   values. Defaults to FALSE.
 #' @param seed.SAM Seed for the main `runSAM` simulation call.
 #' @param seed.cal Seed for the calibration `runSAM` call.
 #'
@@ -81,7 +83,7 @@
 #' @export
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # Example uses functions from the RBesT package
 #' library(RBesT)
 #'
@@ -126,7 +128,8 @@ runCalibratedSAM <- function(
     seed.hist = 1000,
     seed.gMAP = 2000,
     seed.SAM = 3000,
-    seed.cal = 4000
+    seed.cal = 4000,
+    verbose = FALSE
 ) {
 
   message("Starting Step 1: Calibration...")
@@ -163,7 +166,9 @@ runCalibratedSAM <- function(
                    datamat  = datamat_cal,
                    dist     = TRUE
   )
-
+  if (isTRUE(verbose)) {
+    print(CalRes$res_SAM_dist)
+  }
   sam.tau.q <- quantile(CalRes$res_SAM_dist, 1 - typeIER.cal, type = 3)
   rMAP.tau.q <- quantile(CalRes$res_rMAP_dist, 1 - typeIER.cal, type = 3)
   non.tau.q <- quantile(CalRes$res_Non_dist, 1 - typeIER.cal, type = 3)

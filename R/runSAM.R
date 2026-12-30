@@ -321,14 +321,15 @@ runSAM.betaMix <- function(if.prior, theta.h, method.w, prior.odds, nf.prior, de
       post_theta_t_list[[s]] = post_theta_t
       post_theta_c_list[[s]] = post_theta_c
 
+
       res_SAM_tmp <- c(res_SAM_tmp, decision(post_theta_t, SAM.post))
-      res_SAM_dist <- c(res_SAM_dist, decision(post_theta_t, SAM.post, dist = TRUE))
+      res_SAM_dist <- c(res_SAM_dist, decision(post_theta_t, SAM.post, dist = TRUE)$upper)
       if(if.MAP){
         res_Mix_tmp <- c(res_Mix_tmp, decision(post_theta_t, posterior.Mix))
-        res_Mix_dist <- c(res_Mix_dist, decision(post_theta_t, posterior.Mix, dist = TRUE))
+        res_Mix_dist <- c(res_Mix_dist, decision(post_theta_t, posterior.Mix, dist = TRUE)$upper)
       }
       res_Non_tmp <- c(res_Non_tmp, decision(post_theta_t, post_theta_c))
-      res_Non_dist <- c(res_Non_dist, decision(post_theta_t, post_theta_c, dist = TRUE))
+      res_Non_dist <- c(res_Non_dist, decision(post_theta_t, post_theta_c, dist = TRUE)$upper)
 
 
     }

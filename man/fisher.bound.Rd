@@ -35,8 +35,6 @@ finds the smallest number of responders in the experimental arm (\code{rt}) that
 achieves statistical significance based on a one-sided Fisher's exact test.
 }
 \examples{
-\donttest{
 fisher.bound(pc=0.3, nc=40, nt=40, alpha=0.1)
-}
 
 }

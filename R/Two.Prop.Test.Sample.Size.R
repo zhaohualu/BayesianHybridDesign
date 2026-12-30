@@ -17,9 +17,7 @@
 #' @seealso \url{https://www2.ccrb.cuhk.edu.hk/stat/proportion/Casagrande.htm}
 #'
 #' @examples
-#' \donttest{
 #' Two.Prop.Test.Sample.Size(p1=0.27, p2=0.47, alpha = 0.10, beta=0.2, r=2)
-#' }
 #'
 #' @export
 #'

@@ -19,9 +19,8 @@
 #' @export
 #'
 #' @examples
-#' \donttest{
-#' power.binom.test(n=110, p=0.4, p0=0.128)
-#' }
+#' power.binom.test(n = 110, p = 0.4, p0 = 0.128,
+#'                   alternative = "greater", nsim = 1000)
 #'
 power.binom.test <- function(n = 20, p = 0.5, p0 = 0.3, alpha = 0.05,
                              alternative = c("two.sided", "greater", "less"),

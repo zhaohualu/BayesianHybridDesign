@@ -18,9 +18,7 @@
 #' @seealso \code{\link[stats]{fisher.test}}
 #'
 #' @examples
-#' \donttest{
 #' fisher(Yc=12, nc=40, Yt=19, nt=40)
-#' }
 #'
 #' @export
 #'

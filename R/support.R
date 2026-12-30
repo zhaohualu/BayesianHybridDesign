@@ -8,6 +8,11 @@
 #' @param x Values to be transformed.
 #' @param l Link values.
 #'
+#' @return A numeric vector of length 2 containing the lower and upper bounds
+#'   of the support for the specified mixture distribution. If the mixture
+#'   type is unknown (default method), it returns the character string
+#'   "Unknown mixture".
+#'
 #' @name support
 #' @keywords internal
 NULL

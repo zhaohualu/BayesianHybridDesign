@@ -39,8 +39,7 @@ This is used to compare a treatment response rate against a fixed
 historical benchmark.
 }
 \examples{
-\donttest{
-power.binom.test(n=110, p=0.4, p0=0.128)
-}
+power.binom.test(n = 110, p = 0.4, p0 = 0.128,
+                 alternative = "greater", nsim = 1000)
 
 }

@@ -36,8 +36,6 @@ than the control response rate.
 Performs a frequentist analysis of a two-arm study using current data only.
 }
 \examples{
-\donttest{
 Frequentist.Analysis(Yt=18, nt=40, Yc=13, nc=40, conflev=0.8)
-}
 
 }

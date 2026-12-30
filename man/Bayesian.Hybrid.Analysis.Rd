@@ -74,9 +74,6 @@ This function performs the statistical analysis for a Bayesian Hybrid Design
 using a dynamic power prior approach.
 }
 \examples{
-\dontrun{
-# Note: This example relies on the internal package function 'borrow.wt'
-Bayesian.Hybrid.Analysis(Yt=18, nt=40, Yc=13, nc=40, Ych=73,
-                         nche=40, nch=234)
-}
+Bayesian.Hybrid.Analysis(Yt = 8, nt = 20, Yc = 6, nc = 20, Ych = 12,
+                         nche = 20, nch = 40)
 }
