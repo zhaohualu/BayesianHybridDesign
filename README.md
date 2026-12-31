@@ -2,16 +2,23 @@
 
 Bayesian Hybrid Design and Analysis
 
-Instructions to download and install
+## Install from GitHub
 
-#Install devtools if not installed
-
-install.packages("devtools")
-
-#Install BayesianHybridDesign
-
-devtools::install_github("phe9480/BayesianHybridDesign")
-
-#To browse the package functions, type
+```r
+install.packages("remotes")
+remotes::install_github("zhaohualu/BayesianHybridDesign")
 help(package="BayesianHybridDesign")
+```
+
+## Run the Shiny app
+
+Install the optional app dependencies once, then launch the app from
+the installed package.
+
+```r
+install.packages(c("DT", "future", "promises", "SAMprior", "shiny",
+                   "shinydashboard", "shinyjs"))
+shiny::runApp(system.file("shiny", "BayesianHybridDesign",
+                          package = "BayesianHybridDesign", mustWork = TRUE))
+```
 

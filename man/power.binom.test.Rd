@@ -40,6 +40,6 @@ historical benchmark.
 }
 \examples{
 power.binom.test(n = 110, p = 0.4, p0 = 0.128,
-                 alternative = "greater", nsim = 1000)
+                  alternative = "greater", nsim = 1000)
 
 }

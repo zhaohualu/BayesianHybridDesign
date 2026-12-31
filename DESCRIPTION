@@ -14,7 +14,8 @@ Description: Implements Bayesian hybrid designs that incorporate historical
     response rate (ORR). Functions are provided for design calibration,
     sample size calculation, power evaluation, and final analysis. 
     Additionally, it includes functions adapted from the 'SAMprior' package 
-    (v1.1.1) by Yang et al. (2023) <doi:10.1111/biom.13927> to support the
+    (v1.1.1) by Yang, Zhao, Nie, Vallejo and Yuan (2023)
+    <doi:10.1111/biom.13927> to support the
     Self-Adapting Mixture (SAM) prior framework for comparison.
 License: GPL-3
 Encoding: UTF-8
@@ -30,15 +31,28 @@ Imports:
     ggplot2,
     Metrics,
     parallel,
-    RBesT
+    RBesT,
+    grDevices,
+    graphics,
+    stats
 Suggests: 
     broom,
+    DT,
+    future,
     knitr,
+    promises,
     purrr,
     rmarkdown,
     rstanarm,
+    SAMprior,
     scales,
+    shiny,
+    shinydashboard,
+    shinyjs,
     testthat (>= 3.0.0),
     tidyr,
-    tools
+    tools,
+    dplyr,
+    kableExtra,
+    xtable
 

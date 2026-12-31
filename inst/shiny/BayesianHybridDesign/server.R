@@ -1,34 +1,10 @@
-# Server.R
+# server.R
 
 library(shiny)
-library(DT)
-library(nphRshiny)
-library(tidyverse)
-library(mvtnorm)
-library(gsDesign)
-library(plotly)
-library(ggplot2)
-library(SAMprior)
-library(shinyjs)
+library(shinydashboard)
 library(BayesianHybridDesign)
 library(future)
 library(promises)
-library(foreach)
-library(doParallel)
-library(RBesT)
-
-# Configure temp directory for Windows compatibility
-tryCatch({
-  app_temp <- file.path(getwd(), "temp")
-  if (!dir.exists(app_temp)) {
-    dir.create(app_temp, recursive = TRUE)
-  }
-  Sys.setenv(TMPDIR = app_temp)
-  Sys.setenv(TEMP = app_temp)
-  Sys.setenv(TMP = app_temp)
-}, error = function(e) {
-  message("Using system temp directory")
-})
 
 dpp_pmd_stats <- reactiveVal(NULL)
 
@@ -718,7 +694,7 @@ shinyServer(function(input, output, session) {
     df <- as.data.frame(result$TypeI)
     colnames(df) <- paste0("nche=", result$nche_values)
     df <- cbind(pc = result$pc_values, df)
-    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) %>%
+    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) |>
       DT::formatRound(columns = 2:ncol(df), digits = 4)
   })
 
@@ -728,7 +704,7 @@ shinyServer(function(input, output, session) {
     df <- as.data.frame(result$Power)
     colnames(df) <- paste0("nche=", result$nche_values)
     df <- cbind(pc = result$pc_values, df)
-    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) %>%
+    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) |>
       DT::formatRound(columns = 2:ncol(df), digits = 4)
   })
 
@@ -738,7 +714,7 @@ shinyServer(function(input, output, session) {
     df <- as.data.frame(result$pc_mi)
     colnames(df) <- paste0("nche=", result$nche_values)
     df <- cbind(pc = result$pc_values, df)
-    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) %>%
+    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) |>
       DT::formatRound(columns = 2:ncol(df), digits = 4)
   })
 
@@ -748,7 +724,7 @@ shinyServer(function(input, output, session) {
     df <- as.data.frame(result$pc_sdi)
     colnames(df) <- paste0("nche=", result$nche_values)
     df <- cbind(pc = result$pc_values, df)
-    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) %>%
+    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) |>
       DT::formatRound(columns = 2:ncol(df), digits = 4)
   })
 
@@ -1270,7 +1246,7 @@ shinyServer(function(input, output, session) {
     df <- as.data.frame(result$TypeI)
     colnames(df) <- result$methods
     df <- cbind(pc = result$pc_values, df)
-    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) %>%
+    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) |>
       DT::formatRound(columns = 2:ncol(df), digits = 4)
   })
 
@@ -1280,7 +1256,7 @@ shinyServer(function(input, output, session) {
     df <- as.data.frame(result$Power)
     colnames(df) <- result$methods
     df <- cbind(pc = result$pc_values, df)
-    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) %>%
+    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) |>
       DT::formatRound(columns = 2:ncol(df), digits = 4)
   })
 
@@ -1290,7 +1266,7 @@ shinyServer(function(input, output, session) {
     df <- as.data.frame(result$pc_mi)
     colnames(df) <- result$methods
     df <- cbind(pc = result$pc_values, df)
-    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) %>%
+    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) |>
       DT::formatRound(columns = 2:ncol(df), digits = 4)
   })
 
@@ -1300,7 +1276,7 @@ shinyServer(function(input, output, session) {
     df <- as.data.frame(result$pc_sdi)
     colnames(df) <- result$methods
     df <- cbind(pc = result$pc_values, df)
-    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) %>%
+    DT::datatable(df, options = list(pageLength = 10, scrollX = TRUE)) |>
       DT::formatRound(columns = 2:ncol(df), digits = 4)
   })
 

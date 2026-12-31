@@ -88,8 +88,8 @@ Set \code{pt = pc} for Type I Error, or \code{pt > pc} for Power).}
 
 \item{seed.cal}{Seed for the calibration \code{runSAM} call.}
 
-\item{verbose}{Logical. If \code{TRUE}, print the calibration SAM distribution
-values. Defaults to \code{FALSE}.}
+\item{verbose}{Logical. If TRUE, print the calibration SAM distribution
+values. Defaults to FALSE.}
 }
 \value{
 A list with the following components:
